@@ -1,0 +1,1 @@
+import{r as s}from"./request-CSA8yaiJ.js";const c=()=>s.get("/vehicles"),i=e=>s.post("/vehicles",e),d=(e,t)=>s.put(`/vehicles/${e}`,t),a=e=>s.delete(`/vehicles/${e}`),o=()=>s.get("/drivers"),l=e=>s.post("/drivers",e),v=(e,t)=>s.put(`/drivers/${e}`,t),h=e=>s.delete(`/drivers/${e}`);export{l as a,i as b,a as c,h as d,c as e,d as f,o as g,v as u};

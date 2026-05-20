@@ -1,0 +1,1 @@
+import{r as t}from"./request-CSA8yaiJ.js";const r=()=>t.get("/finance/transport/monthly"),e=()=>t.get("/finance/transport/quarterly"),s=()=>t.get("/finance/tender/summary"),n=()=>t.get("/dashboard/stats");export{s as a,r as b,e as c,n as g};
